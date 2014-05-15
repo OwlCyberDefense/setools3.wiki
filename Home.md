@@ -14,7 +14,7 @@ Tresys has and continues to build a number of tools for SELinux.  We package the
 The apol program is a graphical tool to analyze a SELinux policy file.  Some of the features supported are the ability to browse and search policy components (e.g., types, attributes, object classes, roles, users, and booleans), search through type enforcement and other rules, and view file contexts from a filesystem.  Additionally, apol allows you to perform automated, complex analyses of a policy. Current capabilities include domain transition, file relabel, types relationship, and information flow analyses.
 
 
-  * [Further information on apol.](https://github.com/TresysTechnology/setools3/blob/master/apol/apol_help.txt)
+  * [Further information on apol.](apolHelpFiles)
   * [[Screenshot of showing a policy summary|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-policy-summary.png]]
   *  [[Screenshot of searching for rules.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-rule-search.png]]
   *  [[Screenshot of performing a domain transition analysis.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-domain-trans.png]]
