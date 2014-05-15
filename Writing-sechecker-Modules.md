@@ -1,5 +1,3 @@
-#Writing sechecker Modules
-
 Instructions for using the template to add new modules
 
 1.  copy the xx.c and xx.h files to the modules directory
