@@ -1,5 +1,3 @@
-#SETools Screenshots
-
 Here are screenshots of SETools in action. Click on the thumbnail to get
 a larger image.
 
