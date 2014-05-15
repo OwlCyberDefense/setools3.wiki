@@ -1,5 +1,3 @@
-#Download
-
 There are three ways to get SETools:
 
 -   Official tarball distribution.
