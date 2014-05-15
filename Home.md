@@ -1,7 +1,7 @@
 SETools - Policy Analysis Tools for SELinux
 =======
 
-Tresys has and continues to build a number of tools for SELinux.  We package these tools, along with a number of associated libraries, in a single distribution called ''SETools''.  SETools is an [wiki:license open source] project designed to facilitate SELinux policy analysis.  The primary tools are:
+Tresys has and continues to build a number of tools for SELinux.  We package these tools, along with a number of associated libraries, in a single distribution called ''SETools''.  SETools is an [[open source|license]] project designed to facilitate SELinux policy analysis.  The primary tools are:
 
   * [[apol]] - analyze a SELinux policy.
   * [[seaudit]] - analyze audit messages from SELinux.
