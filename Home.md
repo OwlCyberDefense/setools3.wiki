@@ -17,11 +17,10 @@ The apol program is a graphical tool to analyze a SELinux policy file.  Some of 
 
 
   * [[Further information on apol.|apolHelpFiles]]
-  <li><a href="http://oss.tresys.com/projects/setools/chrome/site/images/setools-3.3/apol-policy-summary.png">Screenshot of showing a policy summary.</a>
-  <li><a href="http://oss.tresys.com/projects/setools/chrome/site/images/setools-3.3/apol-rule-search.png">Screenshot of searching for rules.</a>
-  <li><a href="http://oss.tresys.com/projects/setools/chrome/site/images/setools-3.3/apol-domain-trans.png">Screenshot of performing a domain transition analysis.</a>
-  <li><a href="http://oss.tresys.com/projects/setools/chrome/site/images/setools-3.3/apol-trans-info-flow.png">Screenshot of performing a transitive information flow analysis.</a>
-</ul>
+  * [[Screenshot of showing a policy summary|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-policy-summary.png]]
+  *  [[Screenshot of searching for rules.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-rule-search.png]]
+  *  [[Screenshot of performing a domain transition analysis.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-domain-trans.png]]
+  *  [[Screenshot of performing a transitive information flow analysis.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-trans-info-flow.png]]
 
 seaudit
 -------
