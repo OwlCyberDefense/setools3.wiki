@@ -14,7 +14,7 @@ Tresys has and continues to build a number of tools for SELinux.  We package the
 The apol program is a graphical tool to analyze a SELinux policy file.  Some of the features supported are the ability to browse and search policy components (e.g., types, attributes, object classes, roles, users, and booleans), search through type enforcement and other rules, and view file contexts from a filesystem.  Additionally, apol allows you to perform automated, complex analyses of a policy. Current capabilities include domain transition, file relabel, types relationship, and information flow analyses.
 
 
-  * [[Further information on apol.|apolHelpFiles]]
+  * [Further information on apol.](../../blob/master/apol/apol_help.txt)
   * [[Screenshot of showing a policy summary|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-policy-summary.png]]
   *  [[Screenshot of searching for rules.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-rule-search.png]]
   *  [[Screenshot of performing a domain transition analysis.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-domain-trans.png]]
@@ -24,13 +24,9 @@ The apol program is a graphical tool to analyze a SELinux policy file.  Some of 
 
 The seaudit tool allows users to view SELinux audit messages, search and sort those messages, query a policy for rules related to those messages, and perform real-time monitoring of audit messages.  Users may then generate reports on SELinux audit messages in plain text or HTML format.
 
-
-<ul>
-  <li><a href="/projects/setools/wiki/seaudithelp">Further information on seaudit.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-messages.png">Screenshot examining audit messages.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-filter.png">Screenshot of creating a filter.</a>
-</ul>
-
+  *  [Further information on seaudit.](../../blob/master/seaudit_help.txt")
+  *  [Screenshot examining audit messages.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-messages.png)
+  *  [Screenshot of creating a filter.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-filter.png)
 
 ## seaudit-report
 
@@ -44,39 +40,29 @@ The companion to seaudit is seaudit-report, an application to generate reports o
 The sechecker tool is a command line program for performing modular checks on SELinux policy and generaing a report of potential errors or security concerns.  This tool supports the definition of profiles for running multiple modules.  Several profiles are provided with the tool, such as one for basic development checks and another for more complex semantic analyses.
 
 
-<ul>
-  <li><a href="/projects/setools/wiki/secheckerhelp">Further information on sechecker.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-help.png">Screenshot of sechecker.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-list.png">Screenshot of available sechecker modules.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-results.png">Screenshot of a sechecker report.</a>
-</ul>
+  *  [Further information on sechecker.](../../blob/master/sechecker/sechecker_help.txt)
+  *  [Screenshot of sechecker.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-help.png)
+  *  [Screenshot of available sechecker modules.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-list.png)
+  *  [Screenshot of a sechecker report.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-results.png)
 
 ## sediff and sediffx
 
 SETools contains a library that can find differences between two policies.  Two front ends are available, sediff (for the command line) and sediffx (a graphical application).  These tools allow a user to take two policies and find semantic differences, including added or removed types, users, roles, booleans and more importantly, rules.  The semantic difference of a policy is different from a syntactic difference in that it shows the cumulative effect of rules rather than doing a line-by-line comparison.
 
 
-<ul>
-  <li><a href="/projects/setools/wiki/sediffhelp">Further information on sediff and sediffx.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-mls.png">Screenshot of sediffx finding modified MLS levels.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-perm.png">Screenshot of sediffx returning line numbers of modified AV rules.</a>
-  <li><a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-remap.png">Screenshot of sediffx's Remap Types dialog.</a>
-</ul>
+  *  [Further information on sediff and sediffx.](../../blob/master/sediff/sediff_help.txt)
+  *  [Screenshot of sediffx finding modified MLS levels.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-mls.png)
+  *  [Screenshot of sediffx returning line numbers of modified AV rules.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-perm.png)
+  *  [Screenshot of sediffx's Remap Types dialog.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-remap.png)
 
 ## secmds
 
 SETools includes a set of command line tools, collectively called ''secmds'', for analyzing a SELinux policy and for searching and replacing SELinux file contexts.
 
 
-<ul>
-  <li>seinfo is a tool for looking at an SELinux policy and viewing various component elements and statistics.
-    <a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seinfo-help.png">(Screenshot)</a>
-  <li>sesearch is a tool to search for rules (such as allow, type_change, and range_transition) in an SELinux policy.
-    <a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sesearch-help.png">(Screenshot)</a> 
-  <li>findcon is a tool for performing a SELinux file context search upon a filesystem, a file_contexts file, or a database generated by indexcon. This tool allows searches for files that match a particular user, type, path, and so forth. The search string can specify complete contexts, partial contexts, and shell globbing style wildcards.
-    <a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/findcon-help.png">(Screenshot)</a> 
-  <li>replcon is a tool for replacing file contexts. This tool uses the same searching paramaters as findcon, but will then replace the context or part of the context on the matched filesystem objects.
-    <a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/replcon-help.png">(Screenshot)</a> 
-  <li>indexcon is a tool for creating a snapshot of security contexts for SELinux filesystem entities.
-    <a href="https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/indexcon-help.png">(Screenshot)</a>
-</ul>
+  *  seinfo is a tool for looking at an SELinux policy and viewing various component elements and statistics.
+    [(Screenshot)](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seinfo-help.png)
+  *  sesearch is a tool to search for rules (such as allow, type_change, and range_transition) in an SELinux policy. [(Screenshot)](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sesearch-help.png)
+  *  findcon is a tool for performing a SELinux file context search upon a filesystem, a file_contexts file, or a database generated by indexcon. This tool allows searches for files that match a particular user, type, path, and so forth. The search string can specify complete contexts, partial contexts, and shell globbing style wildcards. [(Screenshot)](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/findcon-help.png)
+  *  replcon is a tool for replacing file contexts. This tool uses the same searching paramaters as findcon, but will then replace the context or part of the context on the matched filesystem objects. [(Screenshot)](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/replcon-help.png)
+  *  indexcon is a tool for creating a snapshot of security contexts for SELinux filesystem entities. [(Screenshot)](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/indexcon-help.png)
