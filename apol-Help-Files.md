@@ -1,5 +1,3 @@
-#apol Help Files
-
 The apol program has many features. Below are help files that describe
 its functionality.
 
