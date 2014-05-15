@@ -14,7 +14,7 @@ Tresys has and continues to build a number of tools for SELinux.  We package the
 The apol program is a graphical tool to analyze a SELinux policy file.  Some of the features supported are the ability to browse and search policy components (e.g., types, attributes, object classes, roles, users, and booleans), search through type enforcement and other rules, and view file contexts from a filesystem.  Additionally, apol allows you to perform automated, complex analyses of a policy. Current capabilities include domain transition, file relabel, types relationship, and information flow analyses.
 
 
-  * [Further information on apol.](../../blob/master/apol/apol_help.txt)
+  * [Further information on apol.](https://github.com/TresysTechnology/setools3/blob/master/apol/apol_help.txt)
   * [[Screenshot of showing a policy summary|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-policy-summary.png]]
   *  [[Screenshot of searching for rules.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-rule-search.png]]
   *  [[Screenshot of performing a domain transition analysis.|https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/apol-domain-trans.png]]
@@ -24,7 +24,7 @@ The apol program is a graphical tool to analyze a SELinux policy file.  Some of 
 
 The seaudit tool allows users to view SELinux audit messages, search and sort those messages, query a policy for rules related to those messages, and perform real-time monitoring of audit messages.  Users may then generate reports on SELinux audit messages in plain text or HTML format.
 
-  *  [Further information on seaudit.](../../blob/master/seaudit_help.txt")
+  *  [Further information on seaudit.](https://github.com/TresysTechnology/setools3/blob/master/seaudit_help.txt")
   *  [Screenshot examining audit messages.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-messages.png)
   *  [Screenshot of creating a filter.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-filter.png)
 
@@ -40,7 +40,7 @@ The companion to seaudit is seaudit-report, an application to generate reports o
 The sechecker tool is a command line program for performing modular checks on SELinux policy and generaing a report of potential errors or security concerns.  This tool supports the definition of profiles for running multiple modules.  Several profiles are provided with the tool, such as one for basic development checks and another for more complex semantic analyses.
 
 
-  *  [Further information on sechecker.](../../blob/master/sechecker/sechecker_help.txt)
+  *  [Further information on sechecker.](https://github.com/TresysTechnology/setools3/blob/master/sechecker/sechecker_help.txt)
   *  [Screenshot of sechecker.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-help.png)
   *  [Screenshot of available sechecker modules.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-list.png)
   *  [Screenshot of a sechecker report.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sechecker-results.png)
@@ -50,7 +50,7 @@ The sechecker tool is a command line program for performing modular checks on SE
 SETools contains a library that can find differences between two policies.  Two front ends are available, sediff (for the command line) and sediffx (a graphical application).  These tools allow a user to take two policies and find semantic differences, including added or removed types, users, roles, booleans and more importantly, rules.  The semantic difference of a policy is different from a syntactic difference in that it shows the cumulative effect of rules rather than doing a line-by-line comparison.
 
 
-  *  [Further information on sediff and sediffx.](../../blob/master/sediff/sediff_help.txt)
+  *  [Further information on sediff and sediffx.](https://github.com/TresysTechnology/setools3/blob/master/sediff/sediff_help.txt)
   *  [Screenshot of sediffx finding modified MLS levels.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-mls.png)
   *  [Screenshot of sediffx returning line numbers of modified AV rules.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-perm.png)
   *  [Screenshot of sediffx's Remap Types dialog.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/sediffx-remap.png)
