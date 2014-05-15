@@ -1,5 +1,3 @@
-#Writing New libpoldiff Modules
-
 *August 1, 2007*
 
 ##0. Introduction
