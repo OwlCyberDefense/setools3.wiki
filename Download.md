@@ -2,7 +2,7 @@ There are three ways to get SETools:
 
 -   Official tarball distribution.
 -   git checkout.
--   Pre-compiled binaries.
+-   As part of some Linux distributions, such as Red Hat Enterprise Linux, Fedora, Gentoo, or Debian.
 
 Official Releases
 -----------------
