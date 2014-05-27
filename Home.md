@@ -24,7 +24,7 @@ The apol program is a graphical tool to analyze a SELinux policy file.  Some of 
 
 The seaudit tool allows users to view SELinux audit messages, search and sort those messages, query a policy for rules related to those messages, and perform real-time monitoring of audit messages.  Users may then generate reports on SELinux audit messages in plain text or HTML format.
 
-  *  [Further information on seaudit.](https://github.com/TresysTechnology/setools3/blob/master/seaudit_help.txt")
+  *  [Further information on seaudit.](https://github.com/TresysTechnology/setools3/blob/master/seaudit/seaudit_help.txt)
   *  [Screenshot examining audit messages.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-messages.png)
   *  [Screenshot of creating a filter.](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/images/setools-3.3/seaudit-filter.png)
 
