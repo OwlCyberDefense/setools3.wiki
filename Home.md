@@ -9,7 +9,7 @@ Tresys has and continues to build a number of tools for SELinux.  We package the
   * [sediff](#sediff-and-sediffx) - semantic policy difference tool for SELinux.
   * [secmds](#secmds) - command-line tools to analyze and search SELinux policy.
 
-For the new SETools v4 development, see https://github.com/TresysTechnology/setools/wiki.
+For the development version, SETools v4, see https://github.com/TresysTechnology/setools/wiki.
 
 ## apol
 
