@@ -9,6 +9,8 @@ Tresys has and continues to build a number of tools for SELinux.  We package the
   * [sediff](#sediff-and-sediffx) - semantic policy difference tool for SELinux.
   * [secmds](#secmds) - command-line tools to analyze and search SELinux policy.
 
+For the new SETools v4 development, see https://github.com/TresysTechnology/setools/wiki.
+
 ## apol
 
 The apol program is a graphical tool to analyze a SELinux policy file.  Some of the features supported are the ability to browse and search policy components (e.g., types, attributes, object classes, roles, users, and booleans), search through type enforcement and other rules, and view file contexts from a filesystem.  Additionally, apol allows you to perform automated, complex analyses of a policy. Current capabilities include domain transition, file relabel, types relationship, and information flow analyses.
