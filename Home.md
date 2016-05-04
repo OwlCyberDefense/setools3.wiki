@@ -1,5 +1,7 @@
 ## SETools v3 - Policy Analysis Tools for SELinux
 
+**This version of SETools is no longer being developed.  Please see [SETools v4](https://github.com/TresysTechnology/setools/wiki) for the current version of SETools.**
+
 Tresys has and continues to build a number of tools for SELinux.  We package these tools, along with a number of associated libraries, in a single distribution called ''SETools''.  SETools is an [[open source|license]] project designed to facilitate SELinux policy analysis.  The primary tools are:
 
   * [apol](#apol) - analyze an SELinux policy.
@@ -8,8 +10,6 @@ Tresys has and continues to build a number of tools for SELinux.  We package the
   * [sechecker](#sechecker) - command line tool for performing modular checks on an SELinux policy.
   * [sediff](#sediff-and-sediffx) - semantic policy difference tool for SELinux.
   * [secmds](#secmds) - command-line tools to analyze and search SELinux policy.
-
-For the development version, SETools v4, see https://github.com/TresysTechnology/setools/wiki.
 
 ## apol
 
